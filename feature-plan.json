@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "current_feature": "memory-placement-budget",
+  "features": [
+    {
+      "id": "memory-placement-budget",
+      "title": "Windows WDDM pinned-expert budget tunability",
+      "status": "in_progress",
+      "acceptance": [
+        "Config key --resident-budget-gib accepted and applied correctly",
+        "Free VRAM + host RAM total capacity reported accurately",
+        "Experts placed on cuda0 when total available allows"
+      ],
+      "implementation": [
+        "src/memory/budget.py - budget calculation and placement logic",
+        "src/memory/budget.py - CLI entry point with --resident-budget-gib flag"
+      ],
+      "tests": [
+        "tests/test_budget.py - unit tests for budget calculations"
+      ]
+    }
+  ]
+}
